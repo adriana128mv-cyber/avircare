@@ -1,0 +1,1811 @@
+/* ====================================
+   AVIRCARE UI KIT - DESIGN SYSTEM
+==================================== */
+
+/* =========================
+   1. DESIGN TOKENS
+========================= */
+
+:root {
+    /* Colores */
+    --wine: #600432;
+    --wine-dark: #3d021f;
+    --baby-pink: #ff94e4;
+    --accent: #f6b51e;
+
+    --white: #ffffff;
+    --background: #f8f8f8;
+    --text: #333333;
+    --muted: #8e8e8e;
+    --border: #eeeeee;
+
+    /* Sombras */
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+    --shadow-md: 0 4px 15px rgba(0, 0, 0, 0.08);
+    --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.12);
+
+    /* Radios */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-full: 999px;
+
+    /* Tipografia */
+    --font: 'Roboto', sans-serif;
+
+    --text-xs: 11px;
+    --text-sm: 12px;
+    --text-md: 14px;
+    --text-lg: 18px;
+    --text-xl: 24px;
+    --text-xxl: 32px;
+}
+
+/* =========================
+   2. BASE
+========================= */
+
+body {
+    margin: 0;
+    padding-bottom: 90px;
+    font-family: var(--font);
+    background: var(--background);
+    color: var(--text);
+}
+.container {
+    width: 100% !important;
+    max-width: 1000px !important;
+    margin: 0 auto !important;
+    padding: 0 14px !important;
+}
+a {
+    color: var(--wine);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--baby-pink);
+}
+
+/* =========================
+   3. TYPOGRAPHY
+========================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0;
+    color: var(--wine);
+    font-weight: 700;
+}
+
+h1 { font-size: var(--text-xxl); }
+h2 { font-size: var(--text-xl); }
+h3 { font-size: 20px; }
+h4 { font-size: 18px; }
+h5 { font-size: 16px; }
+h6 { font-size: 14px; }
+
+.section-title {
+    margin: 20px 0 10px;
+    font-size: var(--text-md);
+    font-weight: 700;
+    color: var(--wine);
+}
+
+/* =========================
+   4. NAVBAR
+========================= */
+
+nav {
+    background: var(--wine);
+    box-shadow: none;
+}
+
+.brand-logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+/* =========================
+   5. BUTTONS
+========================= */
+
+.btn {
+    border: 0;
+    border-radius: var(--radius-md);
+    padding: 10px 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.btn-primary {
+    background: var(--wine);
+    color: var(--white);
+}
+
+.btn-primary:hover {
+    background: var(--wine-dark);
+}
+
+.btn-secondary {
+    background: var(--baby-pink);
+    color: var(--wine);
+}
+
+.btn-ghost {
+    background: transparent;
+    color: var(--wine);
+}
+
+/* =========================
+   6. INPUTS
+========================= */
+
+.input-field input[type="text"] {
+    border: 0 !important;
+    border-radius: var(--radius-full) !important;
+    padding-left: 15px !important;
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+}
+
+.input-field input[type="text"]:focus {
+    outline: none;
+    box-shadow: var(--shadow-md);
+}
+
+/* =========================
+   7. CARDS
+========================= */
+
+.card {
+    overflow: hidden;
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    box-shadow: var(--shadow-md);
+}
+
+.card-content {
+    padding: 20px;
+}
+
+/* =========================
+   8. BADGES
+========================= */
+
+.badge {
+    display: inline-block;
+    border-radius: var(--radius-full);
+    padding: 4px 8px;
+    font-size: var(--text-xs);
+    font-weight: 700;
+}
+
+.badge-accent {
+    background: var(--accent);
+    color: #111111;
+}
+
+.badge-primary {
+    background: var(--wine);
+    color: var(--white);
+}
+
+.badge-soft {
+    background: var(--baby-pink);
+    color: var(--wine);
+}
+
+/* =========================
+   9. ICON BUTTONS
+========================= */
+
+.icon-btn {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    z-index: 2;
+    width: 24px;
+    height: 24px;
+    border: 0;
+    border-radius: 50%;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+}
+
+.icon-btn i {
+    font-size: 15px;
+    color: var(--wine);
+}
+
+/* =========================
+   10. OFFERS SLIDER
+========================= */
+
+/* =========================
+   OFFERS SLIDER
+========================= */
+
+.offers-slider {
+    display: flex;
+    gap: 14px;
+    width: 100%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 12px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+}
+
+.offers-slider::-webkit-scrollbar {
+    display: none;
+}
+
+.offer-card {
+    position: relative;
+    flex: 0 0 72%;
+    height: 450px;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #eeeeee;
+    scroll-snap-align: start;
+    box-shadow: var(--shadow-md);
+}
+
+.offer-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Fondo suave solo abajo para leer el texto */
+.offer-card::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 80%;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.65),
+        rgba(0, 0, 0, 0)
+    );
+}
+
+.offer-discount {
+    position: absolute;
+    top: 10px;
+    left: 42px;
+    z-index: 2;
+    border-radius: var(--radius-full);
+    padding: 4px 9px;
+    background: var(--accent);
+    color: #111111;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.offer-info {
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    bottom: 12px;
+    z-index: 2;
+    color: var(--white);
+}
+
+.offer-info h6 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--white);
+}
+
+.offer-info p {
+    margin: 3px 0 0;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--white);
+}
+
+.icon-btn {
+    position: absolute;
+    top: 9px;
+    left: 9px;
+    z-index: 2;
+    width: 24px;
+    height: 24px;
+    border: 0;
+    border-radius: 50%;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+}
+
+.icon-btn i {
+    font-size: 15px;
+    color: var(--wine);
+}
+
+/* =========================
+   11. BUSINESS CARDS
+========================= */
+
+.business-card {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+    padding: 15px;
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    box-shadow: var(--shadow-md);
+}
+
+.business-image {
+    width: 150px;
+    height: 150px;
+    border-radius: var(--radius-md);
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.business-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.business-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.business-category {
+    font-size: var(--text-xs);
+    font-weight: 700;
+    color: var(--wine);
+}
+
+.business-name {
+    margin: 0;
+    font-size: var(--text-md);
+    font-weight: 700;
+    color: var(--text);
+}
+
+.business-location,
+.business-description {
+    margin: 3px 0;
+    font-size: var(--text-xs);
+    color: var(--muted);
+}
+
+.business-reviews {
+    margin: 3px 0;
+    font-size: var(--text-xs);
+    color: var(--baby-pink);
+}
+
+.rating {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    font-size: var(--text-sm);
+    color: var(--wine);
+}
+
+.rating i {
+    font-size: 15px;
+    color: var(--baby-pink);
+}
+
+.business-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 6px;
+}
+
+.view-link {
+    font-size: var(--text-sm);
+    font-weight: 600;
+    color: var(--wine);
+}
+
+.star-favorite {
+    color: var(--baby-pink);
+    cursor: pointer;
+}
+
+/* =========================
+   12. CATEGORIAS
+========================= */
+
+.category-circle {
+    width: 70px;
+    height: 70px;
+    margin: auto;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--baby-pink);
+    box-shadow: var(--shadow-sm);
+}
+
+.category-circle i {
+    font-size: 30px;
+    color: var(--wine);
+}
+
+.category-name {
+    margin-top: 8px;
+    text-align: center;
+    font-size: var(--text-sm);
+}
+/* =========================
+   PAGINA DE CATEGORIAS
+========================= */
+
+.page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 54px;
+    margin-bottom: 12px;
+}
+
+.page-header h6 {
+    font-size: var(--text-md);
+    color: var(--text);
+}
+
+.page-header i {
+    font-size: 22px;
+    color: var(--wine);
+}
+
+.back-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--wine);
+}
+
+.section-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.section-row .section-title {
+    margin-bottom: 10px;
+}
+
+.section-row .text-muted {
+    font-size: var(--text-xs);
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.category-card {
+    min-height: 108px;
+    padding: 14px 10px;
+    border-radius: var(--radius-md);
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+    text-align: center;
+    color: var(--text);
+}
+
+.category-card .category-circle {
+    width: 42px;
+    height: 42px;
+    margin-bottom: 8px;
+}
+
+.category-card .category-circle i {
+    font-size: 22px;
+}
+
+.category-card h6 {
+    margin-bottom: 4px;
+    font-size: var(--text-sm);
+    color: var(--text);
+}
+
+.category-card p {
+    margin: 0;
+    font-size: var(--text-xs);
+    color: var(--muted);
+}
+
+.info-banner {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 12px;
+    padding: 14px;
+    background: var(--baby-pink);
+}
+
+.info-banner i {
+    font-size: 24px;
+    color: var(--wine);
+}
+
+.info-banner h6 {
+    margin-bottom: 4px;
+    font-size: var(--text-sm);
+    color: var(--wine);
+}
+
+.info-banner p {
+    margin: 0;
+    font-size: var(--text-xs);
+    color: var(--wine);
+}
+
+/* =========================
+   PAGINA DE RESULTADOS 
+========================= */
+
+.filters-row {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    scrollbar-width: none;
+}
+
+.filters-row::-webkit-scrollbar {
+    display: none;
+}
+
+.filter-chip {
+    flex-shrink: 0;
+    border-radius: var(--radius-full);
+    padding: 6px 10px;
+    background: #f6dce9;
+    color: var(--wine);
+    font-size: var(--text-xs);
+    font-weight: 700;
+}
+
+.result-card {
+    overflow: hidden;
+    margin-bottom: 14px;
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    box-shadow: var(--shadow-md);
+}
+
+.result-image {
+    position: relative;
+    height: 165px;
+    overflow: hidden;
+}
+
+.result-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.result-image .badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+.result-image .icon-btn {
+    top: 10px;
+    right: 10px;
+    left: auto;
+}
+
+.result-content {
+    padding: 12px;
+}
+
+.result-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.result-content .business-category {
+    margin: 0 0 3px;
+}
+
+.result-content .business-location {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.result-content .business-location i {
+    font-size: 14px;
+    color: var(--wine);
+}
+
+.result-btn {
+    display: block;
+    width: 100%;
+    margin-top: 10px;
+    text-align: center;
+}
+/* =========================
+   PAGINA PERFIL NEGOCIO
+========================= */
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.profile-hero {
+    position: relative;
+    height: 230px;
+    overflow: hidden;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+}
+
+.profile-hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.profile-status {
+    position: absolute;
+    left: 14px;
+    bottom: 14px;
+    border-radius: var(--radius-full);
+    padding: 5px 10px;
+    background: var(--white);
+    color: var(--wine);
+    font-size: var(--text-xs);
+    font-weight: 700;
+}
+
+.profile-card {
+    position: relative;
+    z-index: 2;
+    margin: -10px 14px 0;
+    padding: 16px;
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    box-shadow: var(--shadow-lg);
+}
+
+.profile-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.profile-top h5 {
+    color: var(--text);
+}
+
+.profile-top p {
+    margin: 4px 0 0;
+    font-size: var(--text-xs);
+    color: var(--muted);
+}
+
+.profile-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin: 16px 0;
+    text-align: center;
+}
+
+.profile-stats div {
+    padding: 10px 6px;
+    border-radius: var(--radius-md);
+    background: var(--background);
+}
+
+.profile-stats span {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 9px;
+    font-weight: 700;
+    color: var(--muted);
+}
+
+.profile-stats strong {
+    font-size: var(--text-sm);
+    color: var(--text);
+}
+
+.profile-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.profile-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    text-align: center;
+}
+
+.profile-tabs {
+    display: flex;
+    gap: 18px;
+    margin-top: 22px;
+    border-bottom: 1px solid var(--border);
+}
+
+.profile-tabs a {
+    padding-bottom: 10px;
+    font-size: var(--text-sm);
+    color: var(--text);
+}
+
+.profile-tabs a.active {
+    color: var(--wine);
+    border-bottom: 2px solid var(--wine);
+}
+
+.service-card {
+    display: flex;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 12px;
+    padding: 14px;
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+}
+
+.service-card h6 {
+    margin-bottom: 4px;
+    color: var(--text);
+}
+
+.service-card p {
+    margin: 0;
+    font-size: var(--text-xs);
+    color: var(--muted);
+}
+
+.service-card strong {
+    flex-shrink: 0;
+    color: var(--wine);
+    font-size: var(--text-sm);
+}
+
+/* =========================
+  PAGINA DETALLE NEGOCIO
+========================= */
+
+.details-section {
+    margin-bottom: 18px;
+}
+
+.details-section h5 {
+    margin-bottom: 4px;
+    color: var(--text);
+}
+
+.details-description {
+    margin: 14px 0;
+    font-size: var(--text-sm);
+    line-height: 1.6;
+    color: var(--text);
+}
+
+.details-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.quick-actions {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin: 18px 0;
+    padding: 12px;
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    box-shadow: var(--shadow-md);
+}
+
+.quick-actions a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    font-size: var(--text-xs);
+    color: var(--text);
+}
+
+.quick-actions i {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #f6dce9;
+    color: var(--wine);
+    font-size: 20px;
+}
+
+.map-card {
+    position: relative;
+    height: 180px;
+    overflow: hidden;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+}
+
+.map-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    filter: saturate(0.85);
+}
+
+.map-pin {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 42px;
+    height: 42px;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--white);
+    box-shadow: var(--shadow-md);
+}
+
+.map-pin i {
+    color: var(--wine);
+}
+/* =========================
+   BOOKING SERVICE PAGE
+========================= */
+
+.booking-hero {
+    padding: 20px;
+    border-radius: var(--radius-lg);
+    background: linear-gradient(
+        135deg,
+        var(--wine),
+        var(--wine-dark)
+    );
+    color: var(--white);
+    box-shadow: var(--shadow-md);
+}
+
+.booking-hero h5 {
+    margin-bottom: 8px;
+    color: var(--white);
+}
+
+.booking-meta {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.booking-meta span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: var(--text-xs);
+    color: var(--white);
+}
+
+.booking-meta i {
+    font-size: 15px;
+    color: var(--baby-pink);
+}
+
+.booking-section {
+    margin-top: 18px;
+}
+
+.booking-section h4,
+.booking-section h6 {
+    color: var(--text);
+}
+
+.booking-section p {
+    margin: 8px 0 0;
+    font-size: var(--text-sm);
+    line-height: 1.5;
+    color: var(--text);
+}
+
+.professionals-picker {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.professional-option {
+    position: relative;
+    padding: 8px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    background: var(--white);
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+}
+
+.professional-option.active {
+    border-color: var(--wine);
+}
+
+.professional-option input {
+    position: absolute;
+    opacity: 0;
+}
+
+.professional-option img {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.professional-option strong {
+    display: block;
+    margin-top: 5px;
+    font-size: var(--text-xs);
+    color: var(--text);
+}
+
+.professional-option span {
+    display: block;
+    margin-top: 2px;
+    font-size: 9px;
+    color: var(--muted);
+}
+
+.extra-service {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    padding: 12px;
+    border-radius: var(--radius-md);
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+}
+
+.extra-service input {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--wine);
+}
+
+.extra-service div {
+    flex: 1;
+}
+
+.extra-service strong {
+    display: block;
+    font-size: var(--text-sm);
+    color: var(--text);
+}
+
+.extra-service span {
+    font-size: var(--text-xs);
+    color: var(--muted);
+}
+
+.extra-service b {
+    color: var(--wine);
+    font-size: var(--text-sm);
+}
+
+.booking-summary {
+    display: flex;
+    justify-content: space-between;
+    gap: 14px;
+    margin: 18px 0 12px;
+    padding: 12px;
+    border-radius: var(--radius-md);
+    background: var(--white);
+    box-shadow: var(--shadow-md);
+}
+
+.booking-summary span {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 10px;
+    font-weight: 700;
+    color: var(--muted);
+    text-transform: uppercase;
+}
+
+.booking-summary strong {
+    font-size: var(--text-sm);
+    color: var(--text);
+}
+
+.booking-main-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin: 12px 0 20px;
+    text-align: center;
+}
+
+/* =========================
+   BOOKING DATE PAGE
+========================= */
+
+.booking-progress {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+    margin: 8px 0 18px;
+}
+
+.booking-progress span {
+    height: 4px;
+    border-radius: var(--radius-full);
+    background: var(--border);
+}
+
+.booking-progress .active {
+    background: var(--wine);
+}
+
+.calendar-card {
+    margin-top: 14px;
+    padding: 14px;
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    box-shadow: var(--shadow-md);
+}
+
+.calendar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.calendar-header h6 {
+    color: var(--text);
+}
+
+.calendar-header div {
+    display: flex;
+    gap: 8px;
+}
+
+.calendar-header i {
+    color: var(--wine);
+}
+
+.calendar-weekdays,
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+}
+
+.calendar-weekdays {
+    margin: 16px 0 8px;
+}
+
+.calendar-weekdays span {
+    text-align: center;
+    font-size: 10px;
+    font-weight: 700;
+    color: var(--muted);
+}
+
+.calendar-grid button,
+.calendar-grid span {
+    width: 100%;
+    aspect-ratio: 1;
+    border: 0;
+    border-radius: 50%;
+    background: #f6dce9;
+    color: var(--text);
+    font-size: var(--text-xs);
+}
+
+.calendar-grid button {
+    cursor: pointer;
+}
+
+.calendar-grid button.selected {
+    background: var(--wine);
+    color: var(--white);
+}
+
+.calendar-grid button.disabled {
+    background: var(--border);
+    color: var(--muted);
+}
+
+.calendar-legend {
+    display: flex;
+    gap: 14px;
+    margin-top: 12px;
+    font-size: var(--text-xs);
+    color: var(--muted);
+}
+
+.calendar-legend span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.calendar-legend i {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--wine);
+}
+
+.calendar-legend span:last-child i {
+    background: var(--border);
+}
+
+.selected-date-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 16px;
+    padding: 14px;
+    border-radius: var(--radius-lg);
+    background: #f6dce9;
+}
+
+.selected-date-card i {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--white);
+    color: var(--wine);
+}
+
+.selected-date-card div {
+    flex: 1;
+}
+
+.selected-date-card span {
+    display: block;
+    margin-bottom: 3px;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--wine);
+}
+
+.selected-date-card strong {
+    font-size: var(--text-sm);
+    color: var(--text);
+}
+
+.selected-date-card b {
+    border-radius: var(--radius-full);
+    padding: 5px 8px;
+    background: var(--white);
+    color: var(--wine);
+    font-size: 10px;
+}
+/* =========================
+   SERVICES PAGE
+========================= */
+
+.services-page-header {
+    margin: 12px 0 18px;
+}
+
+.services-page-header h4 {
+    margin-bottom: 3px;
+    color: var(--wine);
+}
+
+.services-page-header p {
+    margin: 0;
+    font-size: var(--text-sm);
+    color: var(--muted);
+}
+
+.services-list {
+    border-top: 1px solid var(--border);
+}
+
+.service-list-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.service-list-item h6 {
+    margin-bottom: 8px;
+    color: var(--text);
+}
+
+.service-list-item strong {
+    color: var(--wine);
+    font-size: var(--text-lg);
+}
+
+.service-select-btn {
+    flex-shrink: 0;
+    border-radius: var(--radius-full);
+    padding: 8px 14px;
+    font-size: var(--text-xs);
+}
+
+.services-help {
+    margin-top: 28px;
+    text-align: center;
+}
+
+.services-help p {
+    margin: 0 0 4px;
+    color: var(--text);
+    font-size: var(--text-sm);
+}
+
+.services-help span {
+    font-size: var(--text-sm);
+    color: var(--text);
+}
+
+/* =========================
+   REVIEWS PAGE
+========================= */
+
+.reviews-summary {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    align-items: center;
+    margin: 12px 0 18px;
+}
+
+.reviews-score strong {
+    display: block;
+    color: var(--wine);
+    font-size: 64px;
+    line-height: 1;
+}
+
+.stars {
+    display: flex;
+    gap: 2px;
+    color: var(--wine);
+}
+
+.stars i {
+    font-size: 22px;
+}
+
+.reviews-bars {
+    display: grid;
+    gap: 7px;
+}
+
+.reviews-bars div {
+    display: grid;
+    grid-template-columns: 12px 1fr;
+    gap: 8px;
+    align-items: center;
+}
+
+.reviews-bars span {
+    font-size: var(--text-xs);
+    font-weight: 700;
+    color: var(--text);
+}
+
+.reviews-bars b {
+    height: 7px;
+    overflow: hidden;
+    border-radius: var(--radius-full);
+    background: var(--border);
+}
+
+.reviews-bars i {
+    display: block;
+    height: 100%;
+    border-radius: var(--radius-full);
+    background: var(--wine);
+}
+
+.reviews-filter {
+    margin-bottom: 18px;
+}
+
+.reviews-filter .filter-chip.active {
+    background: var(--wine);
+    color: var(--white);
+}
+
+.review-card {
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.review-card h6 {
+    margin-bottom: 6px;
+    color: var(--text);
+}
+
+.review-card p {
+    margin: 8px 0 0;
+    font-size: var(--text-sm);
+    line-height: 1.45;
+    color: var(--text);
+}
+
+.review-floating-btn {
+    position: fixed;
+    right: calc(50% - 190px);
+    bottom: 86px;
+    z-index: 10;
+    width: 56px;
+    height: 56px;
+    border: 0;
+    border-radius: 50%;
+    background: var(--wine);
+    color: var(--white);
+    box-shadow: var(--shadow-lg);
+    cursor: pointer;
+}
+
+.review-floating-btn i {
+    font-size: 28px;
+}
+/* =========================
+   BOOKING TIME PAGE
+========================= */
+
+.time-date-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 12px 0 18px;
+    padding: 14px;
+    border: 1px solid #ead5e0;
+    border-radius: var(--radius-lg);
+    background: #fbf5f8;
+}
+
+.time-date-card i {
+    color: var(--wine);
+    font-size: 20px;
+}
+
+.time-date-card strong {
+    display: block;
+    margin-bottom: 4px;
+    font-size: var(--text-sm);
+    color: var(--text);
+}
+
+.time-date-card span {
+    font-size: var(--text-xs);
+    color: var(--wine);
+}
+
+.time-section {
+    margin-bottom: 20px;
+}
+
+.time-section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.time-section-header div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.time-section-header i {
+    color: var(--wine);
+    font-size: 19px;
+}
+
+.time-section-header h6 {
+    color: var(--text);
+}
+
+.time-section-header span {
+    border-radius: var(--radius-full);
+    padding: 4px 8px;
+    background: var(--background);
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.time-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.time-grid button {
+    min-height: 48px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    background: var(--white);
+    color: var(--text);
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: var(--shadow-sm);
+}
+
+.time-grid button.selected {
+    border-color: var(--wine);
+    background: var(--wine);
+    color: var(--white);
+}
+
+.time-grid button:disabled {
+    background: #f3f3f3;
+    color: #b7b7b7;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+.time-summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-top: 22px;
+    padding: 12px 0;
+    border-top: 1px solid var(--border);
+}
+
+.time-summary span {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 10px;
+    font-weight: 700;
+    color: var(--muted);
+    text-transform: uppercase;
+}
+
+.time-summary strong {
+    color: var(--text);
+    font-size: var(--text-lg);
+}
+
+.time-summary b {
+    color: var(--wine);
+    font-size: var(--text-xs);
+}
+
+/* =========================
+   BOOKING CONFIRMATION PAGE
+========================= */
+
+.checkout-section {
+    margin-bottom: 16px;
+}
+
+.checkout-title {
+    margin-bottom: 10px;
+    color: var(--muted);
+    font-size: var(--text-xs);
+    text-transform: uppercase;
+}
+
+.checkout-provider-card {
+    display: flex;
+    gap: 12px;
+    padding: 12px;
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+}
+
+.checkout-provider-card img {
+    width: 68px;
+    height: 68px;
+    border-radius: var(--radius-md);
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.checkout-provider-card h6 {
+    margin-bottom: 4px;
+    color: var(--text);
+}
+
+.checkout-provider-card p {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin: 3px 0;
+    font-size: var(--text-xs);
+    color: var(--muted);
+}
+
+.checkout-provider-card i {
+    font-size: 13px;
+    color: var(--wine);
+}
+
+.checkout-service-card {
+    margin-bottom: 16px;
+    padding: 14px;
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    box-shadow: var(--shadow-md);
+}
+
+.checkout-service-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+}
+
+.checkout-service-top h6 {
+    margin-bottom: 4px;
+    color: var(--wine);
+}
+
+.checkout-service-top p {
+    margin: 0;
+    font-size: var(--text-xs);
+    color: var(--muted);
+}
+
+.checkout-service-top span {
+    height: fit-content;
+    border-radius: var(--radius-full);
+    padding: 4px 8px;
+    background: var(--background);
+    color: var(--text);
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.checkout-date-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.checkout-date-row div {
+    padding: 12px;
+    border-radius: var(--radius-md);
+    background: #fbf5f8;
+}
+
+.checkout-date-row i {
+    margin-bottom: 6px;
+    color: var(--wine);
+    font-size: 18px;
+}
+
+.checkout-date-row span {
+    display: block;
+    margin-bottom: 3px;
+    color: var(--muted);
+    font-size: 10px;
+    text-transform: uppercase;
+}
+
+.checkout-date-row strong {
+    color: var(--text);
+    font-size: var(--text-sm);
+}
+
+.payment-option {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+    padding: 14px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+}
+
+.payment-option.active {
+    border-color: var(--wine);
+    background: #fbf5f8;
+}
+
+.payment-option input {
+    position: absolute;
+    opacity: 0;
+}
+
+.payment-option > i {
+    width: 36px;
+    height: 36px;
+    border-radius: var(--radius-md);
+    display: grid;
+    place-items: center;
+    background: #f6dce9;
+    color: var(--wine);
+    font-size: 20px;
+}
+
+.payment-option div {
+    flex: 1;
+}
+
+.payment-option strong {
+    display: block;
+    margin-bottom: 3px;
+    color: var(--text);
+    font-size: var(--text-sm);
+}
+
+.payment-option span {
+    font-size: var(--text-xs);
+    color: var(--muted);
+}
+
+.payment-option b {
+    width: 16px;
+    height: 16px;
+    border: 1px solid var(--border);
+    border-radius: 50%;
+}
+
+.payment-option.active b {
+    border: 4px solid var(--wine);
+}
+
+.price-summary-card {
+    margin-bottom: 16px;
+    padding: 14px;
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    box-shadow: var(--shadow-md);
+}
+
+.price-summary-card div {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.price-summary-card span {
+    font-size: var(--text-sm);
+    color: var(--text);
+}
+
+.price-summary-card strong {
+    color: var(--text);
+    font-size: var(--text-sm);
+}
+
+.price-summary-card .total {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+}
+
+.price-summary-card .total strong {
+    color: var(--wine);
+    font-size: var(--text-lg);
+}
+
+.price-summary-card p {
+    margin: 8px 0 0;
+    font-size: 10px;
+    color: var(--muted);
+}
+/* =========================
+   13. BOTON NAV
+========================= */
+
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    z-index: 9999;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    border-top: 1px solid var(--border);
+    background: var(--white);
+}
+
+.bottom-nav i {
+    font-size: 28px;
+    color: #999999;
+}
+
+.bottom-nav i.active {
+    color: var(--wine);
+}
+
+/* =========================
+   14. UTILIDADES
+========================= */
+
+.text-muted { color: var(--muted); }
+.text-primary { color: var(--wine); }
+.text-pink { color: var(--baby-pink); }
+
+.mt-1 { margin-top: 5px; }
+.mt-2 { margin-top: 10px; }
+.mt-3 { margin-top: 15px; }
+
+.rounded { border-radius: var(--radius-lg); }
+.shadow { box-shadow: var(--shadow-md); }
+
+/* =========================
+   15. RESPONSIVE
+========================= */
+
+@media screen and (max-width: 600px) {
+    .category-circle {
+        width: 60px;
+        height: 60px;
+    }
+
+    .category-circle i {
+        font-size: 24px;
+    }
+}
