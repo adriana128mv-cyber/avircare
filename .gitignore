@@ -1,0 +1,28 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno
+.env
+
+# Logs
+*.log
+
+# Archivos temporales
+tmp/
+temp/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Configuración de VS Code
+.vscode/
+
+# Cobertura de pruebas
+coverage/
+
+# Caché
+.cache/
+
+# Archivos de npm
+npm-debug.log*
